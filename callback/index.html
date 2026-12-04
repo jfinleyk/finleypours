@@ -7,7 +7,9 @@ main{max-width:720px;margin:0 auto;padding:32px max(5vw,16px) 64px}h1{font-size:
 h2{font-size:21px;margin:28px 0 6px}a{color:var(--crema)}footer{color:var(--mut);font-size:14px;padding:24px max(5vw,16px);text-align:center}</style></head><body>
 <header><h1>Almost done</h1><div>Finley Pours Poster</div></header>
 <main>
-<p><b>Signed in.</b> Copy the whole address from your browser's address bar and paste it into the terminal where <code>connect.py</code> is waiting.</p>
+<p><b>Signed in.</b> Click the button, then go back to the terminal where <code>connect.py</code> is waiting and press Enter.</p>
+<p><button id="c" style="font:inherit;padding:10px 18px;border-radius:999px;border:0;background:#2b1d14;color:#f6efe6;cursor:pointer">Copy sign-in address</button></p>
+<script>c.onclick=()=>navigator.clipboard.writeText(location.href).then(()=>c.textContent="Copied. Press Enter in the terminal.")</script>
 <p>This page does nothing else and stores nothing.</p>
 </main>
 <footer><a href="/finleypours/">Home</a> · <a href="/finleypours/privacy.html">Privacy</a> · <a href="/finleypours/terms.html">Terms</a></footer>
